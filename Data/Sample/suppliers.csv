@@ -1,0 +1,11 @@
+supplier_id,supplier_name,country,tier,contracted_lead_days,data_source
+S01,Northwind Components,China,Strategic,10,SYNTHETIC_DEMO
+S02,Pacific Rim Textiles,Vietnam,Preferred,19,SYNTHETIC_DEMO
+S03,Eurofresh Foods,Italy,Standard,7,SYNTHETIC_DEMO
+S04,Delta Home Goods,Mexico,Preferred,10,SYNTHETIC_DEMO
+S05,Atlas Electronics,Taiwan,Strategic,12,SYNTHETIC_DEMO
+S06,Sunrise Toys Ltd,India,Standard,12,SYNTHETIC_DEMO
+S07,Summit Sports Gear,Germany,Preferred,24,SYNTHETIC_DEMO
+S08,Orion Packaging,Poland,Standard,21,SYNTHETIC_DEMO
+S09,Harbor Supply Co,Turkey,Standard,24,SYNTHETIC_DEMO
+S10,Zenith Manufacturing,South Korea,Strategic,25,SYNTHETIC_DEMO

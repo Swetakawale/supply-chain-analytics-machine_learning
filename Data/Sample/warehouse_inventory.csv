@@ -1,0 +1,161 @@
+warehouse_id,warehouse_name,city,state,region,latitude,longitude,storage_capacity_units,product_id,reorder_point,safety_stock,max_stock,data_source
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P001,56,22,231,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P001,62,24,271,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P001,85,34,303,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P001,95,38,263,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P002,16,6,91,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P002,24,9,106,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P002,22,8,105,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P002,32,12,123,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P003,28,11,156,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P003,36,14,126,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P003,35,14,105,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P003,33,13,145,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P004,79,31,331,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P004,88,35,363,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P004,59,23,208,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P004,45,18,166,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P005,351,140,875,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P005,149,59,380,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P005,548,219,1392,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P005,379,151,985,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P006,118,47,450,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P006,110,44,292,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P006,92,36,240,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P006,115,46,263,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P007,75,30,203,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P007,37,14,143,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P007,92,36,311,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P007,156,62,374,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P008,19,7,90,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P008,24,9,150,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P008,25,10,141,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P008,25,10,136,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P009,103,41,345,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P009,94,37,266,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P009,123,49,281,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P009,98,39,251,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P010,14,5,44,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P010,17,6,53,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P010,24,9,77,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P010,35,14,98,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P011,44,17,186,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P011,27,10,157,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P011,39,15,157,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P011,45,18,248,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P012,76,30,247,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P012,52,20,165,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P012,81,32,238,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P012,32,12,99,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P013,79,31,258,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P013,55,22,193,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P013,49,19,137,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P013,47,18,141,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P014,39,15,155,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P014,263,105,850,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P014,136,54,564,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P014,89,35,470,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P015,26,10,127,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P015,10,4,43,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P015,16,6,47,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P015,10,4,32,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P016,63,25,228,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P016,62,24,198,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P016,71,28,176,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P016,100,40,234,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P017,84,33,236,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P017,68,27,195,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P017,84,33,182,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P017,97,38,249,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P018,53,21,303,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P018,47,18,233,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P018,30,12,157,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P018,42,16,268,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P019,22,8,97,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P019,22,8,80,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P019,22,8,95,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P019,27,10,104,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P020,68,27,190,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P020,112,44,253,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P020,61,24,147,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P020,56,22,127,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P021,18,7,69,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P021,16,6,64,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P021,23,9,96,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P021,43,17,182,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P022,75,30,222,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P022,68,27,223,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P022,70,28,160,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P022,77,30,243,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P023,132,52,325,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P023,91,36,221,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P023,76,30,223,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P023,104,41,223,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P024,86,34,290,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P024,58,23,201,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P024,65,26,271,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P024,87,34,291,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P025,68,27,148,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P025,104,41,293,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P025,56,22,154,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P025,99,39,228,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P026,118,47,307,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P026,76,30,206,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P026,54,21,137,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P026,105,42,337,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P027,47,18,149,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P027,45,18,141,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P027,119,47,437,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P027,107,42,264,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P028,66,26,275,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P028,41,16,176,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P028,57,22,289,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P028,30,12,156,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P029,46,18,112,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P029,109,43,363,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P029,75,30,243,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P029,76,30,271,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P030,58,23,154,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P030,23,9,61,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P030,34,13,73,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P030,48,19,137,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P031,22,8,156,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P031,15,6,78,SYNTHETIC_DEMO
+W10,Sitapura Hub,Jaipur,Rajasthan,North,26.78,75.85,4000,P031,24,9,190,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P031,25,10,145,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P032,51,20,202,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P032,57,22,258,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P032,39,15,197,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P032,77,30,259,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P033,13,5,58,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P033,25,10,173,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P033,31,12,145,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P033,34,13,184,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P034,44,17,192,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P034,20,8,99,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P034,15,6,71,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P034,23,9,100,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P035,92,36,191,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P035,106,42,364,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P035,64,25,154,SYNTHETIC_DEMO
+W12,Kalamassery Hub,Kochi,Kerala,South,10.05,76.32,1500,P035,108,43,244,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P036,25,10,123,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P036,47,18,188,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P036,32,12,159,SYNTHETIC_DEMO
+W08,Narela Hub,New Delhi,Delhi,North,28.85,77.09,3000,P036,40,16,200,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P037,58,23,286,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P037,30,12,177,SYNTHETIC_DEMO
+W06,Sriperumbudur Hub,Chennai,Tamil Nadu,South,12.97,79.94,2000,P037,46,18,286,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P037,45,18,356,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P038,34,13,154,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P038,54,21,181,SYNTHETIC_DEMO
+W05,Peenya Hub,Bengaluru,Karnataka,South,13.03,77.52,3500,P038,68,27,269,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P038,63,25,391,SYNTHETIC_DEMO
+W01,Bhiwandi Hub,Mumbai,Maharashtra,West,19.3,73.06,3500,P039,101,40,255,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P039,67,26,177,SYNTHETIC_DEMO
+W04,Sanand Hub,Ahmedabad,Gujarat,West,22.99,72.38,2500,P039,62,24,213,SYNTHETIC_DEMO
+W07,Shamshabad Hub,Hyderabad,Telangana,South,17.24,78.43,3500,P039,56,22,163,SYNTHETIC_DEMO
+W02,Chakan Hub,Pune,Maharashtra,West,18.76,73.86,2500,P040,63,25,137,SYNTHETIC_DEMO
+W03,Butibori Hub,Nagpur,Maharashtra,Central,20.94,79.02,2000,P040,52,20,127,SYNTHETIC_DEMO
+W09,Dankuni Hub,Kolkata,West Bengal,East,22.68,88.3,2500,P040,122,48,292,SYNTHETIC_DEMO
+W11,Pithampur Hub,Indore,Madhya Pradesh,Central,22.62,75.69,3500,P040,100,40,249,SYNTHETIC_DEMO

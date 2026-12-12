@@ -1,0 +1,82 @@
+{
+  "demand_forecast": {
+    "model": "HistGradientBoostingRegressor (poisson), weekly, 1 week ahead",
+    "test_period": "2025-07-07..2026-12-21",
+    "wape": 0.10448679334654142,
+    "mae": 11.003171749345446,
+    "bias_pct": -2.1727108960810777,
+    "baseline_last_week_wape": 0.13129229678274676,
+    "train_rows": 2840,
+    "test_rows": 3080,
+    "name": "Demand forecast",
+    "task": "Regression (time-series forecasting)",
+    "algorithm": "HistGradientBoostingRegressor",
+    "library": "scikit-learn",
+    "params": "loss = poisson, 300 iterations, learning rate 0.07",
+    "target": "Units demanded per product in the next week",
+    "features": [
+      "Demand 1, 2 and 4 weeks ago",
+      "Average demand of the previous 4 and 8 weeks",
+      "Week of the year and month",
+      "Share of days on promotion",
+      "Product category and unit price"
+    ],
+    "output": "demand_forecast.csv (forecast_units, forecast_type)",
+    "used_in": "Demand Forecasting page, Executive alerts",
+    "baseline": "Last week\u2019s demand"
+  },
+  "stockout_risk": {
+    "model": "HistGradientBoostingClassifier (stockout within 7 days)",
+    "test_period": "2025-07-01..2026-12-24",
+    "positive_rate": 0.06697198668577954,
+    "roc_auc": 0.9778463585717989,
+    "pr_auc": 0.7317593212208806,
+    "f1_at_0.5": 0.626905644829007,
+    "brier": 0.030513316752422026,
+    "baseline_cover_rule_roc_auc": 0.9758786474041571,
+    "baseline_cover_rule_pr_auc": 0.6790339439482812,
+    "train_rows": 80688,
+    "test_rows": 82318,
+    "name": "Stockout risk",
+    "task": "Binary classification",
+    "algorithm": "HistGradientBoostingClassifier",
+    "library": "scikit-learn",
+    "params": "200 iterations, learning rate 0.08",
+    "target": "Stock reaches zero within the next 7 days (yes / no)",
+    "features": [
+      "Units on hand",
+      "Average daily sales over 7 and 28 days",
+      "Days of cover and days of cover \u00f7 supplier lead time",
+      "Units on hand \u00f7 reorder point",
+      "Supplier lead time and month"
+    ],
+    "output": "stockout_risk.csv (stockout_probability_7d, risk_level)",
+    "used_in": "Stockout Risk Analysis page, Executive overview, Location analytics",
+    "baseline": "Days-of-cover rule"
+  },
+  "supplier_delay": {
+    "model": "HistGradientBoostingClassifier (late delivery)",
+    "test_period": "orders from 2025-07-01",
+    "late_rate_test": 0.3510806536636795,
+    "roc_auc": 0.5454359721215936,
+    "pr_auc": 0.38578529197331834,
+    "brier": 0.2377170061046756,
+    "baseline_prior_late_rate_roc_auc": 0.5918416385516304,
+    "train_rows": 1710,
+    "test_rows": 1897,
+    "name": "Supplier delay",
+    "task": "Binary classification",
+    "algorithm": "HistGradientBoostingClassifier",
+    "library": "scikit-learn",
+    "params": "150 iterations, learning rate 0.06, max depth 4",
+    "target": "Purchase order arrives after the promised date (yes / no)",
+    "features": [
+      "Contracted lead time, order quantity, distance (km)",
+      "Order month, supplier tier and country",
+      "Supplier\u2019s late rate on earlier received orders (all, and last 10)"
+    ],
+    "output": "purchase_orders.csv (predicted_delay_probability)",
+    "used_in": "Supplier Analytics page (probability column)",
+    "baseline": "Supplier\u2019s past late rate"
+  }
+}
